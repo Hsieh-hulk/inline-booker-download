@@ -4,7 +4,7 @@
 
 ## 下載
 
-到 [Releases](../../releases/latest) 下載 inline-booker-<版本>-win-x64.zip。
+到 [Releases](../../releases/latest) 下載 `inline-booker-<版本>-win-x64.zip`。
 
 ## 需求
 
@@ -14,7 +14,7 @@
 ## 使用方式
 
 1. 把整個 zip 解壓縮到一般資料夾（不要放在 Program Files，不要直接在 zip 裡執行）。
-2. 執行 inline-booker.exe。程式沒有數位簽章，Windows SmartScreen 可能提出警告。
+2. 執行 `inline-booker.exe`。程式沒有數位簽章，Windows SmartScreen 可能提出警告。
 3. 閱讀並同意使用聲明。
 4. 在「個人資料」填寫姓、名、稱謂、國碼、手機、Email 後儲存。
 5. 選擇流程，填寫網址、人數、日期、時段、桌型等，按「開始」。
@@ -24,8 +24,8 @@
 
 ## 操作小技巧
 
-- **按 Enter 跳欄**：在個人資料表單與訂位設定區的輸入欄位按 Enter，可自動跳至下一個輸入欄位（Shift + Enter 保留換行，中文輸入法組字中不會誤跳）。
-NaN
+- **按 `Enter` 跳欄**：在個人資料表單與訂位設定區的輸入欄位按 `Enter`，可自動跳至下一個輸入欄位（`Shift + Enter` 保留換行，中文輸入法組字中不會誤跳）。
+- **調整介面大小**：使用 `Ctrl + '+'`、`Ctrl + '-'` 或 `Ctrl + 滑鼠滾輪` 縮放介面（80%–180%，自動記憶）；按 `Ctrl + 0` 或點擊頂部列百分比按鈕可一鍵重設為 100%。
 - **淺色／深色主題**：可於右上角切換淺色／深色模式。
 
 ## 注意
@@ -37,13 +37,13 @@ NaN
 
 ## 資料存放
 
-- 個人資料會以 Windows 本機帳號（DPAPI）加密存於程式資料夾的 data\\profile.enc，不會上傳給開發者。
-- 舊版明文 data\\profile.dev.json 會在首次讀取時自動加密遷移並移除。
+- 個人資料會以 Windows 本機帳號（DPAPI）加密存於程式資料夾的 `data\profile.enc`，不會上傳給開發者。
+- 舊版明文 `data\profile.dev.json` 會在首次讀取時自動加密遷移並移除。
 - 若把資料夾移到其他電腦或其他 Windows 帳號，將無法解密，請重新填寫並儲存。
-- 把資料夾交給別人之前，請先移除 data。
+- 把資料夾交給別人之前，請先移除 `data`。
 
 ## 授權
 
-程式採專有授權（保留所有權利，僅限個人非商業使用，不得用於 inline 以外網站），條文見本儲存庫的 [LICENSE](./LICENSE) 與壓縮檔內的 LICENSE.txt。
+程式採專有授權（保留所有權利，僅限個人非商業使用，不得用於 inline 以外網站），條文見本儲存庫的 [LICENSE](./LICENSE) 與壓縮檔內的 `LICENSE.txt`。
 
-隨附第三方元件授權聲明見壓縮檔內的 THIRD_PARTY_NOTICES.txt；Electron 與 Chromium 的授權見 LICENSE.electron.txt 與 LICENSES.chromium.html。
+隨附第三方元件授權聲明見壓縮檔內的 `THIRD_PARTY_NOTICES.txt`；Electron 與 Chromium 的授權見 `LICENSE.electron.txt` 與 `LICENSES.chromium.html`。
