@@ -1,0 +1,28 @@
+inline-booker — Proprietary License
+Copyright (c) 2026-2027 Hsieh-hulk. All rights reserved.
+
+1. Grant. You may install and use the compiled application ("Software") for
+   your own personal, non-commercial use.
+
+2. Restrictions. You may not (a) reverse engineer, decompile, or disassemble
+   the Software, except to the extent applicable law expressly permits despite
+   this restriction; (b) modify the Software or distribute modified copies;
+   (c) redistribute, sell, rent or sublicense the Software; (d) remove or alter
+   the domain restriction or any other protection built into the Software;
+   (e) use the Software with any website other than the inline reservation
+   service it is designed for.
+
+3. Third-party components. The Software includes third-party components
+   (including Electron, Chromium, Playwright and React) licensed under their
+   own terms. Those terms are listed in THIRD_PARTY_NOTICES.txt shipped with
+   the Software and apply to those components instead of this license. Nothing
+   in this license restricts rights you have under those licenses.
+
+4. No warranty. The Software is provided "as is", without warranty of any kind.
+   It does not guarantee that any reservation will be made. You are responsible
+   for complying with the terms of the websites you use it with.
+
+5. Liability. To the extent permitted by law, the authors are not liable for
+   any damages arising from use of the Software.
+
+6. Termination. This license ends automatically if you breach it.
